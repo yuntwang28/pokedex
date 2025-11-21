@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Pokédex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Retro Pokédex</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search Pokémon by name or #number..." autocomplete="off">
+                <div id="suggestions" class="suggestions"></div>
+            </div>
+            <button id="randomBtn" class="random-btn">Random Pokémon</button>
+            <button id="favoritesBtn" class="favorites-btn">❤️ Favorites (<span id="favCount">0</span>)</button>
+        </header>
+
+        <main class="main">
+            <div id="pokemonGrid" class="pokemon-grid"></div>
+            <div id="pokemonDetail" class="pokemon-detail hidden"></div>
+            <div id="favoritesView" class="favorites-view hidden"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
